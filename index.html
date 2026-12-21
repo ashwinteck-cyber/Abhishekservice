@@ -30,13 +30,17 @@
 
             <nav id="nav" aria-label="Main">
                 <a href="#home">Home</a><a href="#machines">New Machines</a><a href="#services">Services</a><a
-                    href="#about">About Us</a><a href="#amc">AMC</a><a href="#blog">Blog</a><a
-                    href="#contact">Contact</a>
+                    href="#about">About Us</a><a href="#amc">AMC</a>
+                <!--
+                    <a href="#blog">Blog</a> -->
+                <a href="#contact">Contact</a>
             </nav>
 
-            <!-- EDIT INSTAGRAM LINK HERE (change abhishekservice to your Instagram ID) 
+            <!--
+             EDIT INSTAGRAM LINK HERE (change abhishekservice to your Instagram ID) 
             <a class="btn ig-round" href="https://www.instagram.com/abhishekservice/" target="_blank" rel="noopener"
-                aria-label="Instagram"></a>  -->
+                aria-label="Instagram"></a> 
+                 -->
 
             <!-- EDIT WHATSAPP MESSAGE HERE -->
             <a class="btn wa-round" data-wa="Hello Abhishek Service, I have an enquiry." aria-label="WhatsApp"></a>
@@ -211,7 +215,7 @@
                             </ul>
                         </details>
                         <div class="row"><a class="btn"
-                                 data-wa="Hello, I want to buy a new machine. Model: MIST. Please share the price and specifications.">Buy
+                                data-wa="Hello, I want to buy a new machine. Model: MIST. Please share the price and specifications.">Buy
                                 Now on WhatsApp</a></div>
                     </article>
 
@@ -358,7 +362,7 @@
             </div>
         </section>
 
-<!--
+        <!--
 
         <section id="blog">
             <div class="wrap">
@@ -521,7 +525,7 @@
         <section id="contact">
             <div class="wrap">
                 <h2>Contact us</h2>
-                
+
                 <!-- EDIT CONTACT NUMBERS HERE -->
                 <div class="row" style="margin:0 0 14px"><a class="btn" href="tel:+919769329934">9769329934</a><a
                         class="btn" href="tel:+917208066456">7208066456</a><a class="btn"
@@ -611,7 +615,7 @@
         </div>
 
     </footer>
-             <!-- ADD CALL AND WHATSAPP BUTTONS HERE -->
+    <!-- ADD CALL AND WHATSAPP BUTTONS HERE -->
     <a class="btn float" style="left:10px" href="tel:+919769329934">📞 Call</a>
     <a class="btn float" style="right:10px" data-wa="Hello Abhishek Service, I have an enquiry.">WhatsApp</a>
     <dialog id="box"><img alt=""><button class="btn" onclick="this.parentNode.close()">Close</button></dialog>
@@ -633,11 +637,11 @@
         const qr = document.getElementById('qr'), ql = document.getElementById('qrlink');
         if (qr && ql && qr.getAttribute('src')) { ql.href = qr.src; ql.hidden = false }*/
 
-               /* MAP PLACEHOLDER */
+        /* MAP PLACEHOLDER */
         const map = document.querySelector('iframe');
         if (!map.getAttribute('src').startsWith('http')) map.srcdoc = '<p style="font-family:sans-serif;text-align:center;margin-top:110px">Your Google Map will appear here</p>';
 
-                /* MENU BUTTON */
+        /* MENU BUTTON */
 
         const nav = document.getElementById('nav'), mb = document.
             getElementById('menu');
@@ -647,7 +651,7 @@
         document.addEventListener('click', e => {
             if (!nav.contains(e.target) && !mb.contains(e.target)) menu(false);
         });
-       /*  FORMS */
+        /*  FORMS */
         document.querySelectorAll('form').forEach(f => {
             const m = f.querySelector('[name=Mobile]');
             m.oninput = () => m.setCustomValidity(/^[6-9]\d{9}$/.test(m.value) ? '' : 'Enter a valid 10-digit mobile number');
